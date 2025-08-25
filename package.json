@@ -1,0 +1,24 @@
+{
+  "name": "aivis-bookkeeper",
+  "version": "1.0.0",
+  "description": "Aivis · 艾智 —— 记账与统计机器人（可扩展 AI Agent 平台的记账模块）",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "LOG_PRETTY=1 LOG_LEVEL=debug node src/bot.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "chart.js": "^4.4.8",
+    "chartjs-node-canvas": "^5.0.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.5",
+    "pino": "^9.9.0",
+    "pino-pretty": "^13.1.1",
+    "telegraf": "^4.16.3"
+  }
+}

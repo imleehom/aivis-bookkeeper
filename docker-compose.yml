@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  aivis-bookkeeper:
+    build: .
+    container_name: aivis-bookkeeper
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app # 如不想映射，可移除此行
+    working_dir: /app
+    command: npm start
